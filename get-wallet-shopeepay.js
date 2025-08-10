@@ -8,9 +8,9 @@ export let options = {
 };
 
 export default function () {
-  const token = 'eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJqb2huX2RvZSIsImlzcyI6Imh0dHBzOi8vYm5pLmNvLmlkIiwiaWF0IjoxNzU0MjcxMDUxLCJleHAiOjE3NTQyODE4NTAsImp0aSI6IjFlNzQxYzMyLTg4MDEtNGFmNC1iOWM4LTIwZmNkY2RmZmJmZCJ9.TmI-0KdIrBU7SOJq4Kl1sL4TeIFTPvxd7xV80Mp0nqlt3JLq72qOVWO10BRFGG5IOAtB2iVlEFn3AR6el98YSQ'; 
+  const token = 'eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJqb2huX2RvZSIsImlzcyI6Imh0dHBzOi8vYm5pLmNvLmlkIiwiaWF0IjoxNzU0ODM2OTkyLCJleHAiOjE3NTQ4Mzc4OTIsImp0aSI6IjM4YmU3ZjE0LWRhYTgtNGZkZC1iNjRiLTM0MmRiMTU0OTIzZiJ9.ApUGJnxUK40QboA8AFTOEdt4Z_EqnS8JB-cpkm-nCazX9zPxsq0SZbClaqt0LGeuP56-piYHTYBwbVWjFCIgKQ'; 
 
-  const url = 'https://kong-proxy-one-gate-payment.apps.ocp-one-gate-payment.skynux.fun/api/payment/wallet?wallet=SHOPEE_PAY';
+  const url = 'https://kong-proxy-one-gate-payment.apps.ocp-one-gate-payment.skynux.fun/api/payment/wallet?ewallet=SHOPEE_PAY';
 
   const params = {
     headers: {

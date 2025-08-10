@@ -8,7 +8,7 @@ export let options = {
 };
 
 export default function () {
-  const token = 'eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJqb2huX2RvZSIsImlzcyI6Imh0dHBzOi8vYm5pLmNvLmlkIiwiaWF0IjoxNzU0MjcxMDUxLCJleHAiOjE3NTQyODE4NTAsImp0aSI6IjFlNzQxYzMyLTg4MDEtNGFmNC1iOWM4LTIwZmNkY2RmZmJmZCJ9.TmI-0KdIrBU7SOJq4Kl1sL4TeIFTPvxd7xV80Mp0nqlt3JLq72qOVWO10BRFGG5IOAtB2iVlEFn3AR6el98YSQ';
+  const token = 'eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJqb2huX2RvZSIsImlzcyI6Imh0dHBzOi8vYm5pLmNvLmlkIiwiaWF0IjoxNzU0ODMyNTczLCJleHAiOjE3NTQ4MzM0NzMsImp0aSI6IjExZjE4YWViLTVlMjQtNDAwMS1hOTM2LTVlODIyNDEwYmMxZSJ9.fPFCax_SStarVtrUQqpribb6pvtrUdAVtOjX94Ul8NNrOMPNanpCBi_4BzUObXu4rWl0L1mcwvxOHiNqTcGNHg';
 
   const url = 'https://kong-proxy-one-gate-payment.apps.ocp-one-gate-payment.skynux.fun/api/payment/account';
 

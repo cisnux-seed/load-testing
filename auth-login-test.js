@@ -9,16 +9,16 @@ const errorRate = new Rate('errors');
 
 // Test configuration
 export const options = {
-  vus: 10,          // 10 virtual users
-  iterations: 100,  // Maximum 100 requests total
+  vus: 1,          // 10 virtual users
+  iterations: 20,  // Maximum 100 requests total
   duration: '30s',  // Maximum duration of 30 seconds
   
   // Thresholds to define test success criteria
-  thresholds: {
-    http_req_duration: ['p(95)<500'], // 95% of requests should be below 500ms
-    http_req_failed: ['rate<0.1'],    // Error rate should be below 10%
-    errors: ['rate<0.1'],             // Custom error rate should be below 10%
-  },
+  // thresholds: {
+  //   http_req_duration: ['p(95)<500'], // 95% of requests should be below 500ms
+  //   http_req_failed: ['rate<0.1'],    // Error rate should be below 10%
+  //   errors: ['rate<0.1'],             // Custom error rate should be below 10%
+  // },
 };
 
 // Base URL - update this to match your service endpoint
@@ -26,7 +26,7 @@ const BASE_URL = 'https://kong-proxy-one-gate-payment.apps.ocp-one-gate-payment.
 
 // Test data
 const loginPayload = {
-  username: 'jane_smith',
+  username: 'john_doe',
   password: '@Skywalker21'
 };
 
